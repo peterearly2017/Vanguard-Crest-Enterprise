@@ -19,7 +19,7 @@ Responsive business landing page created from the supplied website brief.
 - WhatsApp: 08147419006
 - Calls and text: 08056897368
 - Email: prof4741@gmail.com
-- Office: Barunde Quarters, Near ECWA Gospel Barunde, Balanga LGA, Gombe State.
+- Office: Barunde Quarters, Near ECWA Gospel Barunde, Akko LGA, Gombe State.
 
 ## Run / deploy
 Open `index.html` in a browser or deploy the folder to GitHub Pages, Vercel, Netlify or another static host.
